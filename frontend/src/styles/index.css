@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --color-primary-navy: #102B46;
+  --color-academic-blue: #173C5A;
+  --color-secondary-blue: #246B9E;
+  --color-gold: #D4AF70;
+  --color-light-bg: #F4F7FA;
+  --color-white: #FFFFFF;
+  --color-main-text: #273746;
+  --color-muted-text: #718096;
+  --color-border: #E4EAF0;
+}
+
+@theme {
+  --color-navy: #102B46;
+  --color-academic-blue: #173C5A;
+  --color-secondary-blue: #246B9E;
+  --color-gold: #D4AF70;
+  --color-soft-bg: #F4F7FA;
+  --color-slate-brand: #273746;
+  --font-heading: "Poppins", "Inter", sans-serif;
+  --font-serif-accent: "Playfair Display", Georgia, serif;
+  --font-body: "Inter", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: var(--color-light-bg);
+    color: var(--color-main-text);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.02em;
+  }
+}
+
+.font-serif-accent {
+  font-family: var(--font-serif-accent);
+}
+
+.dark body {
+  background-color: #0B1D30;
+  color: #F4F7FA;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 34s linear infinite;
+}
+
+.marquee-paused:hover .animate-marquee,
+.marquee-manual-paused .animate-marquee {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
+  * {
+    scroll-behavior: auto !important;
+  }
+}
