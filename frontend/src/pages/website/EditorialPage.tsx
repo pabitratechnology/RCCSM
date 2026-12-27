@@ -35,7 +35,7 @@ const DEFAULT_FAQS: FaqItem[] = [
   },
   {
     q: 'Who can students contact for guidance on this section?',
-    a: 'Students and parents can reach the college office at 6370584682 (Mon–Sat, 10:00 AM – 4:30 PM) or visit Nayagarh Campus, Nayagarh.',
+    a: 'Students and parents can reach the college office at 6357121862 (Mon–Sat, 10:00 AM – 4:30 PM) or visit Nayagarh Campus, Nayagarh.',
   },
 ];
 

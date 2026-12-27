@@ -202,7 +202,7 @@ export function PublicLayout() {
               <MapPin className="w-3.5 h-3.5 text-[#D4AF70] shrink-0" />
               {COLLEGE_INFO.address}
             </span>
-            <a href="tel:6370584682" className="hidden sm:flex items-center gap-1.5 hover:text-[#D4AF70] transition">
+            <a href="tel:6357121862" className="hidden sm:flex items-center gap-1.5 hover:text-[#D4AF70] transition">
               <Phone className="w-3.5 h-3.5 text-[#D4AF70]" />
               {COLLEGE_INFO.phone}
             </a>

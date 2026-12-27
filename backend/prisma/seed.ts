@@ -18,7 +18,7 @@ async function main() {
       state: 'Odisha',
       country: 'India',
       email: 'rccsm@gmail.com',
-      phone: '6370584682',
+      phone: '6357121862',
     },
   });
 
@@ -241,7 +241,7 @@ async function main() {
       passwordHash: devPasswordHash,
       firstName: 'System',
       lastName: 'Administrator',
-      phone: '6370584682',
+      phone: '6357121862',
     },
   });
 

@@ -1171,7 +1171,7 @@ export function HomePage() {
         ADMISSION ENQUIRY
       </a>
       <a
-        href="tel:6370584682"
+        href="tel:6357121862"
         className="hidden md:flex fixed right-5 bottom-20 z-40 bg-[#E85C58] hover:bg-[#102B46] text-white px-4 py-2.5 rounded-lg shadow-xl flex-col items-end transition"
       >
         <span className="text-[10px] italic font-semibold">For admission enquiry</span>

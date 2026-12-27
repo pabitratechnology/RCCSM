@@ -129,7 +129,7 @@ export function LoginPage({
         </motion.div>
 
         <p className="relative z-10 text-[11px] text-slate-400">
-          3MM+X7M, Nayagarh, Nayagarh, Odisha – 752085 &bull; 6370584682
+          3MM+X7M, Nayagarh, Nayagarh, Odisha – 752085 &bull; 6357121862
         </p>
       </div>
 

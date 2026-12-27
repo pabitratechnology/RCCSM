@@ -80,7 +80,7 @@ export const COLLEGE_INFO = {
   address: 'Nayagarh, Odisha, India',
   district: 'Nayagarh',
   state: 'Odisha',
-  phone: '6370584682',
+  phone: '6357121862',
   email: 'rccsm@gmail.com',
   officeHours: 'Monday – Saturday, 10:00 AM – 4:30 PM',
 };

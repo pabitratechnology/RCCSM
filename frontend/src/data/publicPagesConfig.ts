@@ -97,7 +97,7 @@ export const PUBLIC_EDITORIAL_PAGES: Record<string, EditorialPageConfig> = {
       },
       {
         heading: 'Office Timings',
-        body: 'Monday to Saturday, 10:00 AM to 4:30 PM at Nayagarh Main Campus, Nayagarh. Helpline: 6370584682.',
+        body: 'Monday to Saturday, 10:00 AM to 4:30 PM at Nayagarh Main Campus, Nayagarh. Helpline: 6357121862.',
       },
     ],
   },
@@ -428,7 +428,7 @@ export const PUBLIC_EDITORIAL_PAGES: Record<string, EditorialPageConfig> = {
     title: 'Admission FAQs',
     subtitle: 'Common questions regarding undergraduate admissions at RCCSM College of Managements.',
     sections: [
-      { heading: 'Admission Desk Support', body: 'Contact 6370584682 during office hours (Mon–Sat, 10:00 AM – 4:30 PM) for personalized guidance.' },
+      { heading: 'Admission Desk Support', body: 'Contact 6357121862 during office hours (Mon–Sat, 10:00 AM – 4:30 PM) for personalized guidance.' },
       { heading: 'Subject Combinations', body: 'Major, Minor, and Generic Elective combinations follow state higher education guidelines.' },
     ],
     faqs: [
