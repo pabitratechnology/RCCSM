@@ -1,4 +1,4 @@
-﻿import { useState } from 'react';
+import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, ChevronLeft, ChevronRight, Download, FileText, Quote } from 'lucide-react';
 import { useToast } from '../../contexts/ToastContext';

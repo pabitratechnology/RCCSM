@@ -1,4 +1,4 @@
-﻿# RCCSM College of Managements — Institutional Website & Centralized ERP
+# RCCSM College of Managements — Institutional Website & Centralized ERP
 
 A modular, full-stack College ERP, Public Institutional Website, Dynamic Department Administration System, Student Portal, and Faculty Portal built for **RCCSM College of Managements** (Nayagarh, Odisha, India).
 

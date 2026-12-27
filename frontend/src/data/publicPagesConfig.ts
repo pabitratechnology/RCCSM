@@ -1,4 +1,4 @@
-﻿import { EditorialPageConfig } from '../pages/website/EditorialPage';
+import { EditorialPageConfig } from '../pages/website/EditorialPage';
 
 export const PUBLIC_EDITORIAL_PAGES: Record<string, EditorialPageConfig> = {
   history: {

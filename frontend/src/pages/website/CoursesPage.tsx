@@ -1,4 +1,4 @@
-﻿import { Link } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { ArrowRight, BookOpen, CheckCircle2 } from 'lucide-react';
 import { MOCK_COURSES } from '../../data/mockData';
 import { PageHero } from '../../components/website/PageHero';

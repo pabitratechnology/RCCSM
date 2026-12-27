@@ -1,4 +1,4 @@
-﻿import { Link } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { ArrowRight, Award, BookOpen, CheckCircle2, FileText, GraduationCap, ShieldCheck } from 'lucide-react';
 import { PageHero } from '../../components/website/PageHero';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';

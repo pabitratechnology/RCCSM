@@ -1,4 +1,4 @@
-﻿import http from 'http';
+import http from 'http';
 import { Server as SocketIOServer } from 'socket.io';
 import { app } from './app';
 import { env } from './config/env';

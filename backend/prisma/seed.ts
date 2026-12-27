@@ -1,4 +1,4 @@
-﻿import { PrismaClient, DepartmentType, CourseLevel, NoticeScope, SubjectCategory } from '@prisma/client';
+import { PrismaClient, DepartmentType, CourseLevel, NoticeScope, SubjectCategory } from '@prisma/client';
 import bcrypt from 'bcryptjs';
 
 const prisma = new PrismaClient();

@@ -1,4 +1,4 @@
-﻿import { Award, BookOpen, Compass, ShieldCheck, Users } from 'lucide-react';
+import { Award, BookOpen, Compass, ShieldCheck, Users } from 'lucide-react';
 import { PageHero } from '../../components/website/PageHero';
 import { Timeline } from '../../components/website/InteractiveWidgets';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';
